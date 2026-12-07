@@ -1,0 +1,24 @@
+== EVIDENCIA alumno=E033 hora=2026-12-07T17:28:19Z origen=INC-805_arreglo
+== EVIDENCIA contenedor=e80caab80b6e dbid=1509902213 arranque=2026-12-07T17:18:52 scn=12577150
+
+Session altered.
+
+
+UNDO_TABLESPACE
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+UNDO_L8
+
+
+FILE_NAME								       MB AUT
+---------------------------------------------------------------------- ---------- ---
+/opt/oracle/product/26ai/dbhomeFree/dbs/undo_l8_01.dbf			       10 NO
+
+RESIZE y AUTOEXTEND de /opt/oracle/product/26ai/dbhomeFree/dbs/undo_l8_01.dbf
+
+PL/SQL procedure successfully completed.
+
+
+FILE_NAME								       MB AUT	  MAX_MB
+---------------------------------------------------------------------- ---------- --- ----------
+/opt/oracle/product/26ai/dbhomeFree/dbs/undo_l8_01.dbf			      200 YES	    2048
+

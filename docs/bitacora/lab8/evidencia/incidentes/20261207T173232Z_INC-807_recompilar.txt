@@ -1,0 +1,21 @@
+== EVIDENCIA alumno=E033 hora=2026-12-07T17:32:33Z origen=INC-807_recompilar
+== EVIDENCIA contenedor=e80caab80b6e dbid=1509902213 arranque=2026-12-07T17:18:52 scn=12581527
+
+Session altered.
+
+
+OBJECT_TYPE		OBJECT_NAME		       STATUS
+----------------------- ------------------------------ -------
+PROCEDURE		L8_PAGAR		       INVALID
+
+
+PL/SQL procedure successfully completed.
+
+
+ INVALIDOS
+----------
+	 0
+
+
+no rows selected
+

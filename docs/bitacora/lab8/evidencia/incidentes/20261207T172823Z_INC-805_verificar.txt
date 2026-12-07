@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E033 hora=2026-12-07T17:28:23Z origen=t8/INC-805_verificar
+== EVIDENCIA contenedor=e80caab80b6e dbid=1509902213 arranque=2026-12-07T17:18:52 scn=12577354
+== INC-805 · verificar · alumno E033 · semilla 33
+OK    Incidente INC-805 roto para E033 (semilla 33) el 2026-12-07 17:28 · undo de 10 MB fijo
+OK    la carga masiva cabe en el undo
+OK    el undo de la PDB puede crecer (AUTOEXTENSIBLE) (1)
