@@ -1,0 +1,25 @@
+== EVIDENCIA alumno=E033 hora=2026-12-07T17:26:28Z origen=INC-807_arreglo
+== EVIDENCIA contenedor=e80caab80b6e dbid=1509902213 arranque=2026-12-07T17:18:52 scn=12576818
+
+Session altered.
+
+
+       SID    SERIAL# STATUS   LAST_CALL_ET MODULE     ACTION
+---------- ---------- -------- ------------ ---------- ----------
+	62	21113 INACTIVE		 12 INC-807    cobro
+
+KILL 62,21113
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+
+Table altered.
+
+
+DATA_LENGTH
+-----------
+	 15
+
